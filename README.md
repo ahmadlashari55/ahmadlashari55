@@ -1,6 +1,6 @@
 # Hi, I'm Ahmad Lashari 👋
 
-🇵🇰 Full-Stack Web Developer from Rahim Yar Khan, Pakistan
+🇵🇰 Full-Stack Web Developer from Rahim Yar Khan, Pakistan (hometown: Rajanpur)
 
 I specialize in building modern, secure, and scalable web applications using the Laravel ecosystem and Bootstrap. I love turning complex business logic into clean, user-friendly digital products.
 
@@ -25,10 +25,12 @@ I specialize in building modern, secure, and scalable web applications using the
 
 ## 🌟 Featured Projects:
 
-- 🛒 **[StockFlow POS](https://github.com/ahmadlashari55/stockflow-pos)** - Complete Inventory & Point of Sale System built with Laravel 11 & Bootstrap. (Features: Role-based access, AJAX billing, Dynamic Charts, CSV Reports).
+- 🛒 **[StockFlow POS](https://github.com/ahmadlashari55/stockflow-pos)** - Complete Inventory & Point of Sale System built with Laravel 12 & Bootstrap. (Features: Role-based access, AJAX billing, Dynamic Charts, CSV Reports).
+- 🏋️ **[FitTrack](https://github.com/ahmadlashari55/fittrack)** - Full-stack health & fitness tracker built with Laravel 12 & MySQL. (Features: 40+ Pakistani foods calorie database, exercise tracking with MET formula, rule-based AI analyzer, Chart.js dashboard).
 - 🤖 **[Chatbot Template](https://github.com/ahmadlashari55/chatbot-site)** - An interactive chatbot web template.
 - 🛍️ **[Wholesale Bazaar Template](https://github.com/ahmadlashari55/Wholesale-Bazaar)** - An e-commerce storefront template.
 - 🔧 **[Online Mechanic Website](https://github.com/ahmadlashari55/online-mechanic)** - A service booking website for mechanics.
+- ✋ **[AI Hand Tracking](https://github.com/ahmadlashari55/AI-Hand-Tracking)** - Control your mouse with hand gestures using Python, OpenCV & MediaPipe.
 
 ## 📊 My GitHub Stats:
 <p align="center">
@@ -39,5 +41,13 @@ I specialize in building modern, secure, and scalable web applications using the
 - 📧 Email: **ahmadrazalashari5@gmail.com**
 - 💼 Open for Freelance Projects & Junior Developer Roles!
 
+## 🤝 Connect With Me:
+- 💼 Fiverr: https://fiverr.com/ahmadlashari5
+- ▶️ YouTube (AHMAD STORIES): https://www.youtube.com/@ahmadlashari973
+- 📸 Instagram: https://www.instagram.com/ahmad_lashari55
+- 📧 Email: ahmadrazalashari5@gmail.com
+
 ---
 ⭐ *Feel free to explore my repositories and reach out if you want to build something amazing together!*
+
+⭐ If you like my work, star a repo and follow me here on GitHub — it really helps!
