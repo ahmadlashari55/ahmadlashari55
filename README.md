@@ -25,6 +25,7 @@ I specialize in building modern, secure, and scalable web applications using the
 
 ## 🌟 Featured Projects:
 
+- 🛠️ **[Pak Free Tools](https://ahmadlashari55.github.io/pak-free-tools)** - 26 free online tools for Pakistan: Bijli Bill calculator (NEPRA slabs), English to Urdu translator, Salary Tax 2026-27, Zakat, image compressor to 20KB and more. Built with HTML/CSS/JavaScript, full on-page SEO, live on GitHub Pages. ([Source](https://github.com/ahmadlashari55/pak-free-tools))
 - 🛒 **[StockFlow POS](https://github.com/ahmadlashari55/stockflow-pos)** - Complete Inventory & Point of Sale System built with Laravel 12 & Bootstrap. (Features: Role-based access, AJAX billing, Dynamic Charts, CSV Reports).
 - 🏋️ **[FitTrack](https://github.com/ahmadlashari55/fittrack)** - Full-stack health & fitness tracker built with Laravel 12 & MySQL. (Features: 40+ Pakistani foods calorie database, exercise tracking with MET formula, rule-based AI analyzer, Chart.js dashboard).
 - 🤖 **[Chatbot Template](https://github.com/ahmadlashari55/chatbot-site)** - An interactive chatbot web template.
